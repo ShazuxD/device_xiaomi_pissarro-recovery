@@ -165,6 +165,7 @@ TW_BACKUP_EXCLUSIONS := /data/fonts
 TW_SUPPORT_INPUT_AIDL_HAPTICS := true
 TW_SUPPORT_INPUT_AIDL_HAPTICS_FQNAME := "IVibrator/vibratorfeature"
 TW_USE_LEGACY_BATTERY_SERVICES := true
+OF_FL_PATH1 := /sys/class/leds/torch-light0
 
 # StatusBar
 TW_STATUS_ICONS_ALIGN := center
